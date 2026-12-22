@@ -158,3 +158,9 @@ I developed two slightly different versions of the site:
 `bikepath.screenshot.jpg` shows the Mill Valley–Sausalito path from the [Club Evexia live camera](https://clubevexia.com/live-web-cams/). A second n8n workflow, `bikepath_workflow.json`, updates it every 10 minutes during the same daylight hours as the bridge photo.
 
 The capture time is stored in the photo's EXIF data in UTC. If the camera freezes or fails, the file isn't updated, so check that time before treating the photo as current.
+
+## Bike path flood calendar
+
+`bikepath-floods.ics` lists when the Mill Valley–Sausalito path may flood in daylight over the next year. Subscribe to it in any calendar app at `webcal://www.generouscorp.com/ggb/bikepath-floods.ics`.
+
+`scripts/make_flood_calendar.py` builds it from NOAA tide predictions using the same rules as the GGB Weather app, and the "Update flood calendar" workflow runs it hourly. National Weather Service coastal flood alerts are included while they're active. The times are estimates, and rain and wind can add water.

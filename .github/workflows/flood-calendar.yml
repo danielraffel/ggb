@@ -1,0 +1,51 @@
+name: Update flood calendar
+
+# Rebuilds bikepath-floods.ics from NOAA tide predictions and flood alerts every hour.
+# Nothing is committed when no flood changed. GitHub emails the owner if this fails.
+
+on:
+  schedule:
+    - cron: "20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: flood-calendar
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the calendar
+        run: |
+          for try in 1 2 3; do
+            python3 scripts/make_flood_calendar.py && exit 0
+            sleep 60
+          done
+          exit 1
+
+      - name: Commit it if a flood changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add bikepath-floods.ics
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update flood calendar"
+          # The photo jobs push here too, so try again if one got in first
+          for try in 1 2 3 4 5; do
+            if git pull --rebase && git push; then
+              # GitHub doesn't republish the site for a push made by a workflow unless it's asked
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

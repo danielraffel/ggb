@@ -1,0 +1,1562 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GGB Weather//Bike Path Floods//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bike Path Floods
+X-APPLE-CALENDAR-COLOR:#B8440F
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:20261025T1817Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:17 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261026T1849Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261026T170000Z
+DTEND:20261026T213000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:49 AM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027T1925Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261027T173000Z
+DTEND:20261027T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:25 PM\, at a predicted 6.5 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261028T2006Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261028T180000Z
+DTEND:20261028T230000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:06 PM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029T2053Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261029T190000Z
+DTEND:20261029T233000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:53 PM\, at a predicted 6.4 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261030T2149Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261030T200000Z
+DTEND:20261031T000000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 2:49 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106T1718Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261106T160000Z
+DTEND:20261106T193000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:18 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107T1748Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261107T163000Z
+DTEND:20261107T200000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:48 AM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108T1816Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261108T163000Z
+DTEND:20261108T203000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:16 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109T1845Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261109T170000Z
+DTEND:20261109T210000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:45 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110T1914Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261110T173000Z
+DTEND:20261110T213000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:14 AM\, at a predicted 6.0 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121T1625Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261121T150000Z
+DTEND:20261121T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:25 AM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261122T1658Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261122T150000Z
+DTEND:20261122T193000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:58 AM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123T1735Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261123T153000Z
+DTEND:20261123T203000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:35 AM\, at a predicted 6.6 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124T1815Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261124T160000Z
+DTEND:20261124T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:15 AM\, at a predicted 6.8 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261125T1859Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261125T163000Z
+DTEND:20261125T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:59 AM\, at a predicted 6.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261126T1948Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261126T173000Z
+DTEND:20261126T223000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:48 AM\, at a predicted 6.8 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261127T2041Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261127T183000Z
+DTEND:20261127T233000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:41 PM\, at a predicted 6.6 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261128T2138Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261128T200000Z
+DTEND:20261129T000000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:38 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204T1600Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261204T143000Z
+DTEND:20261204T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:00 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T1635Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:35 AM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206T1709Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261206T153000Z
+DTEND:20261206T193000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:09 AM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207T1742Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T200000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:42 AM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208T1815Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261208T163000Z
+DTEND:20261208T203000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:15 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209T1848Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261209T170000Z
+DTEND:20261209T210000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:48 AM\, at a predicted 6.0 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220T1536Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T180000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:36 AM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221T1619Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261221T140000Z
+DTEND:20261221T190000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:19 AM\, at a predicted 6.6 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222T1706Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T143000Z
+DTEND:20261222T200000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:06 AM\, at a predicted 6.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223T1756Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T153000Z
+DTEND:20261223T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:56 AM\, at a predicted 7.1 ft. The path can f
+ lood from 6.1 ft.\n\nA Coastal Flood Advisory covers this time\, so the w
+ ater may be higher than predicted.\n\nThis is an estimate from tide predi
+ ctions. Rain and wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224T1847Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261224T160000Z
+DTEND:20261224T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:47 AM\, at a predicted 7.1 ft. The path can 
+ flood from 6.1 ft.\n\nA Coastal Flood Advisory covers this time\, so the 
+ water may be higher than predicted.\n\nThis is an estimate from tide pred
+ ictions. Rain and wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225T1940Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261225T170000Z
+DTEND:20261225T223000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:40 AM\, at a predicted 6.9 ft. The path can 
+ flood from 6.1 ft.\n\nA Coastal Flood Advisory covers this time\, so the 
+ water may be higher than predicted.\n\nThis is an estimate from tide pred
+ ictions. Rain and wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T2034Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261226T183000Z
+DTEND:20261226T233000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:34 PM\, at a predicted 6.6 ft. The path can 
+ flood from 6.1 ft.\n\nA Coastal Flood Advisory covers this time\, so the 
+ water may be higher than predicted.\n\nThis is an estimate from tide pred
+ ictions. Rain and wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T2130Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20261227T200000Z
+DTEND:20261227T233000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:30 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101T1426Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270101T130000Z
+DTEND:20270101T170000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:26 AM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T1512Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270102T133000Z
+DTEND:20270102T173000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:12 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103T1556Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270103T140000Z
+DTEND:20270103T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:56 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104T1638Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270104T150000Z
+DTEND:20270104T190000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:38 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105T1718Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270105T153000Z
+DTEND:20270105T193000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:18 AM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106T1757Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270106T163000Z
+DTEND:20270106T203000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:57 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107T1834Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T210000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:34 AM\, at a predicted 6.0 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108T1911Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270108T180000Z
+DTEND:20270108T213000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:11 AM\, at a predicted 5.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117T1403Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270117T123000Z
+DTEND:20270117T163000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:03 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118T1459Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270118T130000Z
+DTEND:20270118T173000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:59 AM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119T1557Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270119T133000Z
+DTEND:20270119T190000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:57 AM\, at a predicted 6.6 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120T1654Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270120T143000Z
+DTEND:20270120T200000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:54 AM\, at a predicted 6.8 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121T1749Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270121T153000Z
+DTEND:20270121T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:49 AM\, at a predicted 7.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122T1843Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270122T163000Z
+DTEND:20270122T213000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:43 AM\, at a predicted 6.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123T1936Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270123T173000Z
+DTEND:20270123T223000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:36 AM\, at a predicted 6.7 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124T2029Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270124T190000Z
+DTEND:20270124T230000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:29 PM\, at a predicted 6.3 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216T1437Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270216T130000Z
+DTEND:20270216T170000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:37 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217T1545Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270217T140000Z
+DTEND:20270217T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:45 AM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270218T1647Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270218T150000Z
+DTEND:20270218T193000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:47 AM\, at a predicted 6.4 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219T1745Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270219T160000Z
+DTEND:20270219T203000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:45 AM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220T1839Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270220T170000Z
+DTEND:20270220T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:39 AM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221T1932Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270221T180000Z
+DTEND:20270221T220000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:32 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270517T0445Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270517T033000Z
+DTEND:20270517T070000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:45 PM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602T0433Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270602T030000Z
+DTEND:20270602T070000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:33 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270603T0512Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270603T033000Z
+DTEND:20270603T073000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:12 PM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604T0553Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270604T040000Z
+DTEND:20270604T083000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:53 PM\, at a predicted 6.5 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614T0324Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270614T020000Z
+DTEND:20270614T060000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:24 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615T0405Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270615T023000Z
+DTEND:20270615T063000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:05 PM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616T0445Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270616T030000Z
+DTEND:20270616T073000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:45 PM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270617T0523Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270617T033000Z
+DTEND:20270617T080000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:23 PM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630T0307Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270630T013000Z
+DTEND:20270630T053000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:07 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270701T0353Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270701T020000Z
+DTEND:20270701T063000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:53 PM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270702T0442Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270702T023000Z
+DTEND:20270702T073000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:42 PM\, at a predicted 6.6 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270703T0533Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270703T030000Z
+DTEND:20270703T083000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:33 PM\, at a predicted 6.8 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704T0625Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270704T040000Z
+DTEND:20270704T093000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:25 PM\, at a predicted 6.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270711T0106Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270710T233000Z
+DTEND:20270711T033000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:06 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270712T0154Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270712T003000Z
+DTEND:20270712T043000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:54 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713T0242Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270713T010000Z
+DTEND:20270713T050000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:42 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714T0331Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270714T013000Z
+DTEND:20270714T060000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:31 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270715T0418Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270715T023000Z
+DTEND:20270715T070000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:18 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270716T0502Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270716T030000Z
+DTEND:20270716T073000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:02 PM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270717T0544Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270717T040000Z
+DTEND:20270717T080000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:44 PM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270728T0134Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270728T000000Z
+DTEND:20270728T040000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:34 PM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729T0229Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270729T003000Z
+DTEND:20270729T050000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:29 PM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730T0328Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270730T010000Z
+DTEND:20270730T063000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:28 PM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270731T0426Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270731T020000Z
+DTEND:20270731T073000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:26 PM\, at a predicted 6.7 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270801T0523Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270801T030000Z
+DTEND:20270801T083000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:23 PM\, at a predicted 6.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270806T2247Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270806T213000Z
+DTEND:20270807T010000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 3:47 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270807T2329Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270807T220000Z
+DTEND:20270808T020000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 4:29 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270809T0015Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270808T223000Z
+DTEND:20270809T023000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 5:15 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270810T0107Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270809T233000Z
+DTEND:20270810T033000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:07 PM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827T0205Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270827T000000Z
+DTEND:20270827T043000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:05 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828T0314Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270828T010000Z
+DTEND:20270828T060000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:14 PM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270829T0418Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270829T020000Z
+DTEND:20270829T070000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:18 PM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902T2041Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270902T193000Z
+DTEND:20270902T230000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:41 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903T2117Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270903T200000Z
+DTEND:20270903T233000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 2:17 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904T2155Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270904T203000Z
+DTEND:20270905T003000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 2:55 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270905T2236Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270905T210000Z
+DTEND:20270906T010000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 3:36 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929T1847Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270929T173000Z
+DTEND:20270929T210000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:47 AM\, at a predicted 6.0 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930T1920Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20270930T180000Z
+DTEND:20270930T213000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:20 PM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001T1954Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271001T180000Z
+DTEND:20271001T223000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:54 PM\, at a predicted 6.3 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271002T2029Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271002T190000Z
+DTEND:20271002T230000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:29 PM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271003T2106Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271003T193000Z
+DTEND:20271003T233000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 2:06 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271016T1918Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271016T180000Z
+DTEND:20271016T213000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:18 PM\, at a predicted 5.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271017T1949Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271017T183000Z
+DTEND:20271017T220000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:49 PM\, at a predicted 6.0 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018T2024Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271018T183000Z
+DTEND:20271018T223000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:24 PM\, at a predicted 6.1 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271019T2107Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271019T193000Z
+DTEND:20271019T233000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 2:07 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027T1730Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271027T160000Z
+DTEND:20271027T200000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:30 AM\, at a predicted 6.1 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028T1804Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271028T163000Z
+DTEND:20271028T203000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:04 AM\, at a predicted 6.3 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029T1838Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271029T170000Z
+DTEND:20271029T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:38 AM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030T1913Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271030T173000Z
+DTEND:20271030T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:13 PM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031T1948Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271031T180000Z
+DTEND:20271031T223000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:48 PM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101T2026Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271101T190000Z
+DTEND:20271101T223000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 1:26 PM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271112T1734Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271112T160000Z
+DTEND:20271112T200000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:34 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113T1805Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271113T163000Z
+DTEND:20271113T203000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:05 AM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114T1840Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271114T163000Z
+DTEND:20271114T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:40 AM\, at a predicted 6.3 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271115T1919Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271115T170000Z
+DTEND:20271115T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:19 AM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271116T2002Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271116T180000Z
+DTEND:20271116T223000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:02 PM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117T2051Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271117T190000Z
+DTEND:20271117T233000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:51 PM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123T1536Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271123T143000Z
+DTEND:20271123T180000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 7:36 AM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124T1615Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271124T143000Z
+DTEND:20271124T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:15 AM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271125T1652Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271125T150000Z
+DTEND:20271125T193000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:52 AM\, at a predicted 6.4 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271126T1729Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271126T153000Z
+DTEND:20271126T200000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:29 AM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127T1806Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271127T160000Z
+DTEND:20271127T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:06 AM\, at a predicted 6.5 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128T1843Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271128T163000Z
+DTEND:20271128T213000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:43 AM\, at a predicted 6.4 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271129T1921Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271129T173000Z
+DTEND:20271129T220000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:21 AM\, at a predicted 6.2 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271130T2000Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271130T183000Z
+DTEND:20271130T220000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:00 PM\, at a predicted 5.9 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210T1615Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271210T143000Z
+DTEND:20271210T183000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:15 AM\, at a predicted 6.0 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271211T1653Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271211T150000Z
+DTEND:20271211T193000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 8:53 AM\, at a predicted 6.3 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212T1733Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271212T153000Z
+DTEND:20271212T203000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 9:33 AM\, at a predicted 6.5 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213T1817Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271213T160000Z
+DTEND:20271213T210000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 10:17 AM\, at a predicted 6.7 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271214T1903Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271214T163000Z
+DTEND:20271214T220000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:03 AM\, at a predicted 6.7 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215T1952Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271215T173000Z
+DTEND:20271215T223000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 11:52 AM\, at a predicted 6.6 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271216T2044Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271216T190000Z
+DTEND:20271216T233000Z
+SUMMARY:Bike path flooding likely
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 12:44 PM\, at a predicted 6.3 ft. The path can 
+ flood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and
+  wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271221T1406Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271221T130000Z
+DTEND:20271221T163000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:06 AM\, at a predicted 5.9 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271222T1452Z@bikepath-floods.ggb
+DTSTAMP:20261222T000000Z
+DTSTART:20271222T130000Z
+DTEND:20271222T173000Z
+SUMMARY:Bike path flooding possible
+LOCATION:Mill Valley-Sausalito Path
+DESCRIPTION:Highest around 6:52 AM\, at a predicted 6.2 ft. The path can f
+ lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
+ wind can add water. Check conditions before you go.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
