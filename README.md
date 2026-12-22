@@ -157,3 +157,9 @@ I developed two slightly different versions of the site:
 
   * View a real-time image of the bridge
   * Check the expected weather for their planned crossings
+
+## Bike path photo
+
+`bikepath.screenshot.jpg` shows the Mill Valley–Sausalito path from the [Club Evexia live camera](https://clubevexia.com/live-web-cams/). A second n8n workflow, `bikepath_workflow.json`, updates it every 10 minutes during the same daylight hours as the bridge photo.
+
+The capture time is stored in the photo's EXIF data in UTC. If the camera freezes or fails, the file isn't updated, so check that time before treating the photo as current.

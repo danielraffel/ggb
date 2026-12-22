@@ -1,0 +1,158 @@
+[
+  {
+    "id": "BikePathCam00001",
+    "name": "Bike Path Photo",
+    "active": false,
+    "nodes": [
+      {
+        "id": "bp1",
+        "name": "Every 10 Minutes",
+        "type": "n8n-nodes-base.scheduleTrigger",
+        "typeVersion": 1.2,
+        "position": [
+          0,
+          0
+        ],
+        "parameters": {
+          "rule": {
+            "interval": [
+              {
+                "field": "cronExpression",
+                "expression": "3-59/10 * * * *"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "bp2",
+        "name": "Daylight Only",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          220,
+          0
+        ],
+        "parameters": {
+          "jsCode": "// Same hours as the bridge camera: sunrise until the end of civil twilight.\nconst now = new Date();\nconst rad = Math.PI / 180, lat = 37.88 * rad, lon = -122.517;\nconst n = (now - Date.UTC(2000, 0, 1, 12)) / 86400000;\nconst g = (357.528 + 0.9856003 * n) * rad;\nconst lam = (280.46 + 0.9856474 * n + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * rad;\nconst eps = 23.439 * rad;\nconst ra = Math.atan2(Math.cos(eps) * Math.sin(lam), Math.cos(lam));\nconst dec = Math.asin(Math.sin(eps) * Math.sin(lam));\nconst hour = (((280.46062 + 360.98564737 * n + lon) % 360) * rad) - ra;\nconst altitude = Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(hour)) / rad;\nconst rising = Math.sin(hour) < 0;\nreturn altitude > (rising ? -0.833 : -6) ? [{ json: { altitude } }] : [];\n"
+        }
+      },
+      {
+        "id": "bp3",
+        "name": "Get Camera Photo",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [
+          440,
+          0
+        ],
+        "parameters": {
+          "url": "https://ipcamlive.com/player/snapshot.php?alias=69334935af13a",
+          "options": {
+            "timeout": 30000,
+            "response": {
+              "response": {
+                "responseFormat": "file"
+              }
+            }
+          }
+        },
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 5000
+      },
+      {
+        "id": "bp4",
+        "name": "Check and Stamp Photo",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          660,
+          0
+        ],
+        "parameters": {
+          "jsCode": "// Reject anything that isn't a real camera frame, and write the capture time (UTC)\n// into the JPEG's EXIF so the app never has to guess how old a photo is.\nlet jpg = await this.helpers.getBinaryDataBuffer(0, 'data');\nif (jpg.length < 15000 || jpg[0] !== 0xff || jpg[1] !== 0xd8) {\n  throw new Error(`Not a usable camera frame (${jpg.length} bytes)`);\n}\n\n// A frozen camera returns the same bytes. Skip it so the old photo's age keeps showing.\nlet hash = 0;\nfor (const b of jpg) hash = (Math.imul(hash, 31) + b) | 0;\nconst memory = $getWorkflowStaticData('global');\nif (memory.lastHash === hash) return [];\nmemory.lastHash = hash;\n\nconst now = new Date().toISOString(); // 2026-12-22T20:15:00.000Z\nconst taken = `${now.slice(0, 10).replaceAll('-', ':')} ${now.slice(11, 19)}\\0`;\nconst tiff = Buffer.alloc(84);\ntiff.write('MM\\0*', 0, 'latin1');\ntiff.writeUInt32BE(8, 4);\nconst entry = (at, tag, type, count, value) => {\n  tiff.writeUInt16BE(tag, at);\n  tiff.writeUInt16BE(type, at + 2);\n  tiff.writeUInt32BE(count, at + 4);\n  tiff.writeUInt32BE(value, at + 8);\n};\ntiff.writeUInt16BE(1, 8);\nentry(10, 0x8769, 4, 1, 26);              // pointer to the EXIF block\ntiff.writeUInt16BE(2, 26);\nentry(28, 0x9003, 2, 20, 56);             // DateTimeOriginal\nentry(40, 0x9011, 2, 7, 76);              // OffsetTimeOriginal\ntiff.write(taken, 56, 'latin1');\ntiff.write('+00:00\\0', 76, 'latin1');\nconst body = Buffer.concat([Buffer.from('Exif\\0\\0', 'latin1'), tiff]);\nconst head = Buffer.from([0xff, 0xe1, 0, 0]);\nhead.writeUInt16BE(body.length + 2, 2);\n\n// JFIF (APP0) has to stay first when it's there.\nconst at = jpg[2] === 0xff && jpg[3] === 0xe0 ? 4 + jpg.readUInt16BE(4) : 2;\njpg = Buffer.concat([jpg.subarray(0, at), head, body, jpg.subarray(at)]);\nreturn [{ json: { taken: now, bytes: jpg.length }, binary: { data: { data: jpg.toString('base64'), mimeType: 'image/jpeg', fileName: 'bikepath.screenshot.jpg' } } }];\n"
+        }
+      },
+      {
+        "id": "bp5",
+        "name": "Save to GitHub",
+        "type": "n8n-nodes-base.github",
+        "typeVersion": 1,
+        "position": [
+          880,
+          0
+        ],
+        "parameters": {
+          "resource": "file",
+          "operation": "edit",
+          "owner": "danielraffel",
+          "repository": "ggb",
+          "filePath": "bikepath.screenshot.jpg",
+          "binaryData": true,
+          "commitMessage": "Update bike path photo"
+        },
+        "credentials": {
+          "githubApi": {
+            "id": "RjaNdPXu3qbrFO2W",
+            "name": "GitHub account"
+          }
+        },
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 5000
+      }
+    ],
+    "connections": {
+      "Every 10 Minutes": {
+        "main": [
+          [
+            {
+              "node": "Daylight Only",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Daylight Only": {
+        "main": [
+          [
+            {
+              "node": "Get Camera Photo",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Get Camera Photo": {
+        "main": [
+          [
+            {
+              "node": "Check and Stamp Photo",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Check and Stamp Photo": {
+        "main": [
+          [
+            {
+              "node": "Save to GitHub",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "settings": {
+      "executionOrder": "v1",
+      "timezone": "America/Los_Angeles",
+      "saveDataSuccessExecution": "none"
+    }
+  }
+]
