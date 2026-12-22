@@ -1,5 +1,5 @@
 """Writes bikepath-floods.ics, when the Mill Valley-Sausalito path may flood in the next year, and beside it
-bikepath.html and bikepath-floods.json, which the notice on index.html reads.
+bikepath.html, its share image, and bikepath-floods.json, which the notice on index.html reads.
 
 Uses the same rules as the GGB Weather app (SharedPackage/.../Flood/FloodForecast.swift).
 Change both together. Floods entirely in the dark are left out.
@@ -15,7 +15,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from flood_page import page
+from flood_page import clock, next_flood, page
+from share_image import draw
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
 LIKELY, POSSIBLE, WET, FLOOD = 6.3, 5.9, 5.5, 6.1  # feet
@@ -151,15 +152,19 @@ def main(output="bikepath-floods.ics", saved_tides=None, saved_alerts=None):
     count = text.count("BEGIN:VEVENT")
     if count < 20:
         sys.exit(f"Only {count} floods in more than a year. Something is wrong, so the calendar was not changed.")
-    web = page(rows, found, alerted, now, lambda t: t.astimezone(PACIFIC), half_hour)
+    coming = [w for w in found if not w["dark"] and w["end"] > now][:12]
+    local = lambda t: t.astimezone(PACIFIC)
+    web = page(rows, coming, found, alerted, now, local, half_hour)
+    folder, first = os.path.dirname(output), next_flood(coming, local, half_hour)
+    draw(os.path.join(folder, "bikepath-share.png"), rows=rows, local=local, clock=clock, **first)
     with open(output, "w", newline="") as f:
         f.write(text)
-    with open(os.path.join(os.path.dirname(output), "bikepath.html"), "w") as f:
+    with open(os.path.join(folder, "bikepath.html"), "w") as f:
         f.write(web)
-    coming = [{"start": f"{half_hour(w['start']):%Y-%m-%dT%H:%MZ}", "end": f"{half_hour(w['end']):%Y-%m-%dT%H:%MZ}", "likely": w["likely"]}
-              for w in found if not w["dark"] and w["end"] > now][:12]
-    with open(os.path.join(os.path.dirname(output), "bikepath-floods.json"), "w") as f:
-        json.dump({"floods": coming}, f, indent=1)
+    soon = [{"start": f"{half_hour(w['start']):%Y-%m-%dT%H:%MZ}", "end": f"{half_hour(w['end']):%Y-%m-%dT%H:%MZ}", "likely": w["likely"]}
+            for w in coming]
+    with open(os.path.join(folder, "bikepath-floods.json"), "w") as f:
+        json.dump({"floods": soon}, f, indent=1)
     print(f"{count} floods written, {text.count('flooding likely')} likely, {sum(bool(w['alert']) and not w['dark'] for w in found)} during an alert")
 
 
