@@ -43,8 +43,10 @@ sunrise_utc = sun_times["sunrise"].astimezone(utc)
 civil_twilight_utc = sun_times["dusk"].astimezone(utc)
 
 # Decision logic
-is_stale = now_utc - commit_time_utc > timedelta(minutes=30)
-in_daylight = sunrise_utc <= now_utc <= civil_twilight_utc
+limit = timedelta(minutes=45)
+is_stale = now_utc - commit_time_utc > limit
+# The last photo before sunrise is from yesterday, so give the cameras time to start.
+in_daylight = sunrise_utc + limit <= now_utc <= civil_twilight_utc
 
 # Output for logging
 print(f"::notice::File last updated: {commit_time_utc}")
@@ -55,3 +57,5 @@ print(f"::notice::Is stale? {is_stale}, In daylight window? {in_daylight}")
 # Write result to GITHUB_OUTPUT
 with open(os.environ["GITHUB_OUTPUT"], "a") as output:
     output.write(f"stale={'true' if is_stale and in_daylight else 'false'}\n")
+    output.write(f"fresh={'false' if is_stale else 'true'}\n")
+    output.write(f"updated={commit_time_utc:%Y-%m-%d %H:%M} UTC\n")

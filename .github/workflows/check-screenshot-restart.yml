@@ -1,13 +1,34 @@
 name: Check Screenshot Update & Restart n8n
 
+# When a photo stops updating in daylight, open one issue (GitHub emails the owner)
+# and restart n8n once. The issue closes itself when photos are back.
+# The server's own watchdog handles the case where n8n is simply down.
+
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: photo-check-${{ github.ref }}
+
 jobs:
   check-screenshot:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - image: ggb.screenshot.png
+            title: Bridge photo has stopped updating
+            restart: true
+          - image: bikepath.screenshot.jpg
+            title: Bike path photo has stopped updating
+            restart: false
 
     steps:
       - name: Checkout repo
@@ -21,12 +42,11 @@ jobs:
       - name: Install dependencies
         run: pip install pytz requests astral
 
-      - name: Run Python check script
+      - name: Check photo age
         id: check
-        run: |
-          python scripts/check_image_staleness.py
+        run: python scripts/check_image_staleness.py
         env:
-          IMAGE_PATH: "ggb.screenshot.png"
+          IMAGE_PATH: ${{ matrix.image }}
           GITHUB_REPO: "danielraffel/ggb"
           BRANCH: "main"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,21 +54,38 @@ jobs:
           LONGITUDE: "-122.4783"
           TIMEZONE: "America/Los_Angeles"
 
-      - name: SSH & Restart n8n if stale
-        if: steps.check.outputs.stale == 'true'
+      - name: Open or close the issue
+        id: issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: ${{ matrix.title }}
+          STALE: ${{ steps.check.outputs.stale }}
+          FRESH: ${{ steps.check.outputs.fresh }}
+          UPDATED: ${{ steps.check.outputs.updated }}
         run: |
-          echo "$SSH_KEY" > key.pem
-          chmod 600 key.pem
-          ssh -i key.pem -o StrictHostKeyChecking=no $SSH_USERNAME@$SSH_HOST << 'EOF'
-            set -e
-            echo "🔁 Restarting n8n..."
-            /home/$SSH_USERNAME/restart.sh n8n || echo "⚠️ n8n restart failed"
+          number=$(gh issue list --state open --limit 100 --json number,title,author \
+            --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions"))[0].number // empty')
+          if [ "$STALE" = true ] && [ -z "$number" ]; then
+            gh issue create --title "$TITLE" --body "Last updated $UPDATED. This issue closes itself when photos resume."
+            echo "opened=true" >> "$GITHUB_OUTPUT"
+          elif [ "$FRESH" = true ] && [ -n "$number" ]; then
+            gh issue close "$number" --comment "Photos are updating again as of $UPDATED."
+          fi
 
-            echo "✅ Restart attempt completed."
-            echo "📄 Last 10 lines of restart log:"
-            [ -f /home/$SSH_USERNAME/restart.log ] && tail -n 10 /home/$SSH_USERNAME/restart.log || echo "⚠️ restart.log not found"
-          EOF
+      - name: Restart n8n once per outage
+        if: matrix.restart && steps.issue.outputs.opened == 'true'
         env:
           SSH_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
           SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
           SSH_HOST: ${{ secrets.SSH_HOST }}
+        run: |
+          (umask 077; echo "$SSH_KEY" > key.pem)
+          # Share the server watchdog's lock so two restarts can't overlap.
+          ssh -i key.pem -o BatchMode=yes -o StrictHostKeyChecking=accept-new "$SSH_USERNAME@$SSH_HOST" \
+            'flock -w 300 /tmp/core_services_watch.lock ~/restart.sh n8n || exit 1
+             for i in $(seq 1 24); do
+               curl --noproxy "*" -fsS -m 5 http://127.0.0.1:5678/healthz/readiness && exit 0
+               sleep 5
+             done
+             echo "n8n did not become ready"; exit 1'

@@ -31,20 +31,16 @@ If you typically start from the same location, you can set time offsets to match
 
 ## 🔁 Auto-Restart Script When Screenshot Stops Updating (GitHub Actions + Python)
 
-To ensure the site continues to show **up-to-date bridge conditions**, this repo includes a **GitHub Actions workflow** that **monitors the freshness** of the latest screenshot. If the image has **not been updated for 30+ minutes** during **daylight hours** (between sunrise and civil twilight in California), it automatically **SSHs into a remote server** and **restarts the screenshot capture script** (`./restart.sh n8n`).
+A GitHub Action checks how old the bridge and bike path photos are. If either one hasn't updated for 45 minutes during daylight, it opens a GitHub issue. If it's the bridge photo, the Action also restarts n8n on the server.
 
 ### How It Works
 
-1. **Scheduled GitHub Action** runs every 10 minutes.
-2. A **Python script** uses the [GitHub API](https://docs.github.com/en/rest/commits/commits?apiVersion=2022-11-28) to:
-   * Fetch the **last commit timestamp** for `ggb.screenshot.png`
-   * Calculate **sunrise** and **civil twilight end** using [Astral](https://astral.readthedocs.io/)
-   * Compare the current time against the most recent commit
-3. If:
-   * 30+ minutes have passed since the last commit, **and**
-   * it is currently daylight (between sunrise and civil twilight end)
-     → the workflow marks the screenshot as **stale**.
-4. If stale, the Action **SSHs into a remote server** (e.g., `your-server.example.com`) as a **limited automation user** (e.g., `youruser`) using a **restricted SSH key**, and executes `./restart.sh n8n`.
+1. The **scheduled Action** runs about every 10 minutes.
+2. A **Python script** uses the GitHub API to find when each photo last changed, and [Astral](https://astral.readthedocs.io/) to work out sunrise and civil twilight. The check starts 45 minutes after sunrise.
+3. If a photo is stale, the Action opens **one issue** and, for the bridge photo, connects over SSH and runs `restart.sh n8n` **once**.
+4. The issue **closes itself** when photos resume.
+
+If n8n itself goes down, a separate check on the server restarts it within about 5 minutes.
 
 ### Key Implementation Details
 
@@ -53,7 +49,6 @@ To ensure the site continues to show **up-to-date bridge conditions**, this repo
   * Astral library with timezone set to `America/Los_Angeles`
 * 🔐 **Secure SSH**:
   * SSH private key is stored as a GitHub Secret: `SSH_PRIVATE_KEY`
-  * Public key on the server uses a `command="..."` restriction to limit access **only** to restarting the script
 * ⚙️ **Flexible logic**:
   * Repo name, image path, timezone, lat/lon, and GitHub branch are configurable via environment variables
 * 🕓 **Modern GitHub Actions output handling**:
@@ -65,16 +60,16 @@ To ensure the site continues to show **up-to-date bridge conditions**, this repo
 
 ### File References
 
-* **Workflow file**: `.github/workflows/check-image-and-restart.yml`
+* **Workflow file**: `.github/workflows/check-screenshot-restart.yml`
 * **Python script**: `scripts/check_image_staleness.py`
 
 ### TL;DR Behavior Summary
 
 | Condition                           | Action Taken            |
 | ----------------------------------- | ----------------------- |
-| Updated <30 minutes ago             | ✅ Do nothing            |
-| Updated >30 minutes ago at night    | 🌙 Do nothing           |
-| Updated >30 minutes ago in daylight | 🔁 SSH + restart script |
+| Updated <45 minutes ago             | ✅ Close any open issue  |
+| Updated >45 minutes ago at night    | 🌙 Do nothing           |
+| Updated >45 minutes ago in daylight | 🔁 Open an issue; restart n8n if it's the bridge |
 
 ## Screenshot from Live Web Cam
 
