@@ -1,6 +1,6 @@
 name: Update flood calendar
 
-# Rebuilds bikepath-floods.ics from NOAA tide predictions and flood alerts every hour.
+# Rebuilds bikepath-floods.ics and bikepath.html from NOAA tide predictions and flood alerts every hour.
 # Nothing is committed when no flood changed. GitHub emails the owner if this fails.
 
 on:
@@ -34,7 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add bikepath-floods.ics
+          git add bikepath-floods.ics bikepath.html
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,4 +1,4 @@
-"""Writes bikepath-floods.ics: when the Mill Valley-Sausalito path may flood in the next year.
+"""Writes bikepath-floods.ics, when the Mill Valley-Sausalito path may flood in the next year, and bikepath.html beside it.
 
 Uses the same rules as the GGB Weather app (SharedPackage/.../Flood/FloodForecast.swift).
 Change both together. Floods entirely in the dark are left out.
@@ -13,6 +13,8 @@ import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+
+from flood_page import page
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
 LIKELY, POSSIBLE, WET, FLOOD = 6.3, 5.9, 5.5, 6.1  # feet
@@ -141,14 +143,18 @@ def calendar(found, before, now, oldest):
 
 def main(output="bikepath-floods.ics", saved_tides=None, saved_alerts=None):
     rows = tides(json.load(open(saved_tides)) if saved_tides else fetch_tides())
-    found = windows(rows, alerts(json.load(open(saved_alerts)) if saved_alerts else get(ALERT_URL)))
+    alerted = alerts(json.load(open(saved_alerts)) if saved_alerts else get(ALERT_URL))
+    found, now = windows(rows, alerted), datetime.now(timezone.utc)
     before = open(output, newline="").read() if os.path.exists(output) else ""
-    text = calendar(found, before, datetime.now(timezone.utc), rows[0][0])
+    text = calendar(found, before, now, rows[0][0])
     count = text.count("BEGIN:VEVENT")
     if count < 20:
         sys.exit(f"Only {count} floods in more than a year. Something is wrong, so the calendar was not changed.")
+    web = page(rows, found, alerted, now, lambda t: t.astimezone(PACIFIC), half_hour)
     with open(output, "w", newline="") as f:
         f.write(text)
+    with open(os.path.join(os.path.dirname(output), "bikepath.html"), "w") as f:
+        f.write(web)
     print(f"{count} floods written, {text.count('flooding likely')} likely, {sum(bool(w['alert']) and not w['dark'] for w in found)} during an alert")
 
 
