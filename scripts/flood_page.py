@@ -7,7 +7,7 @@ import math
 from datetime import datetime, timedelta
 from html import escape
 
-SITE = "https://www.generouscorp.com/ggb/"
+SITE = "https://www.generouscorp.com/ggb/"  # Its images are cached for hours, so the live photo comes from GitHub
 DAYS = 7
 
 
@@ -103,7 +103,7 @@ def page(rows, coming, found, alerted, now, local, half_hour):
     alert = next((a for a in alerted if a[2] > now), None)
     notice = f'<p class="alert"><strong>{escape(alert[0])}</strong> until {date(local(alert[2]))}, {clock(local(alert[2]))}. Water may run higher than predicted.</p>' if alert else ""
     table = "\n".join(
-        f'<tr><td><time datetime="{s:%Y-%m-%dT%H:%M%z}">{d}</time></td><td class="{k}">{k.title()} {t}</td><td>{h}</td></tr>' for d, k, t, h, s in entries)
+        f'<tr><td><time datetime="{s:%Y-%m-%dT%H:%M%z}">{d}</time></td><td class="{k}">{k.title()} <span>{t}</span></td><td>{h}</td></tr>' for d, k, t, h, s in entries)
     about = "See when high tides may flood the Mill Valley–Sausalito bike path in Marin: next flood times, a week of tides, king tide dates and a live photo."
     share = f"Flooding {kind} {day}, {times}, with a predicted high tide of {tide}. See the week's tides and a live photo."
     image = f"{SITE}bikepath-share.png?v={first['start']:%Y%m%d}{kind}"  # A new address, because apps remember share images
@@ -185,7 +185,7 @@ input {{ width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; p
 <p class="quiet">Predicted high tide of {tide}. The path can flood from about 6.1 ft.</p>
 {notice}
 </section>
-<a href="https://clubevexia.com/live-web-cams/"><img src="bikepath.screenshot.jpg" width="1280" height="720" alt="Latest photo of the parking lot and bike path by Club Evexia in Sausalito"></a>
+<a href="https://clubevexia.com/live-web-cams/"><img src="https://raw.githubusercontent.com/danielraffel/ggb/main/bikepath.screenshot.jpg" width="1280" height="720" alt="Latest photo of the parking lot and bike path by Club Evexia in Sausalito"></a>
 <section>
 <div class="top"><h2>Tides This Week</h2><span id="reading" class="quiet" aria-live="polite"></span>
 <span class="zoom" hidden><button type="button" data-show="hours" aria-pressed="true">Hours</button><button type="button" data-show="week" aria-pressed="false">Week</button></span></div>
