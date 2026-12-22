@@ -27,4 +27,5 @@ jobs:
           GGB_WEBHOOK_SECRET: ${{ secrets.GGB_WEBHOOK_SECRET }}
           GGB_WEBHOOK_URL: ${{ secrets.GGB_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CAPTURED_AT: ${{ github.event.head_commit.timestamp }}
         run: python detect_screenshot.py

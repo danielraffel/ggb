@@ -1,8 +1,12 @@
 from PIL import Image
 import numpy as np
 import requests
+import base64
 import os
+import struct
 import sys
+import zlib
+from datetime import datetime, timezone
 
 STAGING_FILE_PATH = "staging.ggb.screenshot.png"
 FINAL_FILE_PATH = "ggb.screenshot.png"
@@ -58,6 +62,18 @@ def get_file_sha(file_path):
         return response.json().get('sha')
     return None
 
+def add_capture_time(png, taken):
+    """Store the capture time (UTC) in the PNG's EXIF so apps can tell how old the photo is."""
+    exif = Image.Exif()
+    exif[0x8769] = {
+        0x9003: taken.astimezone(timezone.utc).strftime("%Y:%m:%d %H:%M:%S"),  # DateTimeOriginal
+        0x9011: "+00:00",  # OffsetTimeOriginal
+    }
+    body = b"eXIf" + exif.tobytes().removeprefix(b"Exif\0\0")
+    chunk = struct.pack(">I", len(body) - 4) + body + struct.pack(">I", zlib.crc32(body))
+    # The signature and header chunk are always the first 33 bytes.
+    return png[:33] + chunk + png[33:]
+
 def copy_staging_to_final(staging_path, final_path):
     """Copy staging file content to final file, keeping staging file intact"""
     # Get the content of the staging file
@@ -72,8 +88,13 @@ def copy_staging_to_final(staging_path, final_path):
         print(f"Failed to get staging file: {response.status_code}")
         return False
     
-    staging_data = response.json()
-    content = staging_data['content']
+    content = response.json()['content']
+    taken = os.environ.get("CAPTURED_AT")  # when n8n saved the staging image
+    if taken:
+        try:
+            content = base64.b64encode(add_capture_time(base64.b64decode(content), datetime.fromisoformat(taken))).decode()
+        except Exception as e:
+            print(f"Could not add the capture time: {e}")
     
     # Get SHA of existing final file (if it exists)
     final_sha = get_file_sha(final_path)
