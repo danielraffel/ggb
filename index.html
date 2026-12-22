@@ -22,6 +22,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"></script>
     <style>
+        /* Shown when the Sausalito bike path may flood today or tomorrow */
+        #flood-notice:not([hidden]) { display: block; padding: 12px 16px; background: #f8e6dd; color: #9a380b; }
+        #flood-notice.possible { background: #f5efd3; color: #6b5600; }
+        #flood-notice strong, #flood-notice span { display: block; }
+        body.night-mode #flood-notice { background: #43291c; color: #ffb185; }
+        body.night-mode #flood-notice.possible { background: #3b351c; color: #ecd06a; }
+
         /* Animation for blinking effect */
         @keyframes blink {
             0%, 100% { opacity: 1; }
@@ -130,7 +137,8 @@
                 <img id="ggb-image" class="w-full h-full object-cover" src="https://raw.githubusercontent.com/danielraffel/ggb/main/ggb.screenshot.png" alt="Golden Gate Bridge">
             </div>
             <div id="sunset-info" class="text-sm mt-2 text-center"></div>
-            <p class="text-sm mt-1 text-center"><a class="text-blue-500 underline" href="bikepath.html">Sausalito bike path flooding and tides</a></p>
+            <p id="flood-link" class="text-sm mt-1 text-center"><a class="text-blue-500 underline" href="bikepath.html">Sausalito bike path flooding and tides</a></p>
+            <a id="flood-notice" class="rounded-lg mt-3 mb-4" href="bikepath.html" hidden><strong></strong><span></span></a>
         </div>
 
         <!-- First crossing information -->
@@ -1091,6 +1099,27 @@
                 element.classList.remove('animate-blink');
             }, 1500);
         }
+    </script>
+    <script>
+        // Same rule as the app: only floods today or tomorrow, in Pacific time
+        fetch('bikepath-floods.json').then(r => r.json()).then(({ floods }) => {
+            const zone = { timeZone: 'America/Los_Angeles' };
+            const day = t => new Date(t).toLocaleDateString('en-CA', zone); // 2026-12-23
+            const time = t => new Date(t).toLocaleTimeString('en-US', { ...zone, hour: 'numeric', minute: '2-digit' }).replace(':00', '');
+            const now = Date.now(), today = day(now);
+            const next = new Date(today + 'T12:00Z');
+            next.setUTCDate(next.getUTCDate() + 1);
+            const tomorrow = next.toISOString().slice(0, 10);
+            const flood = floods.find(f => new Date(f.end) > now);
+            if (!flood || ![today, tomorrow].includes(day(flood.start))) return;
+            const notice = document.getElementById('flood-notice'), started = new Date(flood.start) <= now;
+            notice.querySelector('strong').textContent = `Sausalito bike path: flooding ${flood.likely ? 'likely' : 'possible'}`;
+            notice.querySelector('span').textContent = started ? `Now until about ${time(flood.end)}`
+                : `${day(flood.start) === today ? 'Today' : 'Tomorrow'} ${time(flood.start)}\u2013${time(flood.end)}`;
+            notice.classList.toggle('possible', !flood.likely);
+            notice.hidden = false;
+            document.getElementById('flood-link').hidden = true;
+        }).catch(() => {}); // The plain link stays
     </script>
 </body>
 </html>

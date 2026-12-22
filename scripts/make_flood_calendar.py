@@ -1,4 +1,5 @@
-"""Writes bikepath-floods.ics, when the Mill Valley-Sausalito path may flood in the next year, and bikepath.html beside it.
+"""Writes bikepath-floods.ics, when the Mill Valley-Sausalito path may flood in the next year, and beside it
+bikepath.html and bikepath-floods.json, which the notice on index.html reads.
 
 Uses the same rules as the GGB Weather app (SharedPackage/.../Flood/FloodForecast.swift).
 Change both together. Floods entirely in the dark are left out.
@@ -155,6 +156,10 @@ def main(output="bikepath-floods.ics", saved_tides=None, saved_alerts=None):
         f.write(text)
     with open(os.path.join(os.path.dirname(output), "bikepath.html"), "w") as f:
         f.write(web)
+    coming = [{"start": f"{half_hour(w['start']):%Y-%m-%dT%H:%MZ}", "end": f"{half_hour(w['end']):%Y-%m-%dT%H:%MZ}", "likely": w["likely"]}
+              for w in found if not w["dark"] and w["end"] > now][:12]
+    with open(os.path.join(os.path.dirname(output), "bikepath-floods.json"), "w") as f:
+        json.dump({"floods": coming}, f, indent=1)
     print(f"{count} floods written, {text.count('flooding likely')} likely, {sum(bool(w['alert']) and not w['dark'] for w in found)} during an alert")
 
 

@@ -165,4 +165,6 @@ The capture time is stored in the photo's EXIF data in UTC. If the camera freeze
 
 `bikepath.html` shows the same floods with a week of tides, at https://www.generouscorp.com/ggb/bikepath.html.
 
-`scripts/make_flood_calendar.py` builds both from NOAA tide predictions using the same rules as the GGB Weather app, and the "Update flood calendar" workflow runs it hourly. National Weather Service coastal flood alerts are included while they're active. The times are estimates, and rain and wind can add water.
+The main page shows a notice when a flood is possible today or tomorrow, from `bikepath-floods.json`.
+
+`scripts/make_flood_calendar.py` builds all three from NOAA tide predictions using the same rules as the GGB Weather app, and the "Update flood calendar" workflow runs it hourly. National Weather Service coastal flood alerts are included while they're active. The times are estimates, and rain and wind can add water.
