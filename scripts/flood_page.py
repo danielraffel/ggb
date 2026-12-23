@@ -129,7 +129,8 @@ def page(rows, coming, found, alerted, now, local, half_hour):
 <meta name="description" content="{about}">
 <link rel="canonical" href="{SITE}bikepath.html">
 <link rel="alternate" type="text/calendar" title="Bike path floods" href="{SITE}bikepath-floods.ics">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="apple-touch-icon.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="alternate" type="application/json" title="Next bike path floods" href="{SITE}bikepath-floods.json">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Golden Gate Bridge Weather">

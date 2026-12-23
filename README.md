@@ -181,6 +181,5 @@ These belong to others, so the MIT License doesn't cover them and their owners' 
 * **Tide predictions and flood alerts**: [NOAA](https://tidesandcurrents.noaa.gov/) and the [National Weather Service](https://www.weather.gov/), U.S. Government data in the public domain
 * **6.1 ft flood level**: [Bike Path Flood Alert](https://github.com/jbandoro/mill-valley-sausalito-bikepath-flood-alert) by Justin Bandoro, MIT License
 * **Inter font** (`scripts/fonts/Inter.ttf`): [SIL Open Font License](scripts/fonts/OFL.txt)
-* **Cyclist icon** (`apple-touch-icon.png`): Apple's emoji artwork
 
-The GGB Weather name and app icon (`ggb-weather-icon.png`) aren't covered by the MIT License either.
+The GGB Weather name and app icon (`ggb-weather-icon.png`, `apple-touch-icon.png`) aren't covered by the MIT License either.
