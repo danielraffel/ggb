@@ -211,6 +211,7 @@ input {{ width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; p
 <input readonly value="{SITE}bikepath-floods.ics" aria-label="Calendar link" onfocus="this.select()">
 </section>
 <p class="quiet">These are estimates, updated every hour from <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414819">NOAA tide predictions for Sausalito</a> and National Weather Service flood alerts. Rain and wind can add water, so check conditions before you go. Floods at night aren't listed. The flood level is based on <a href="https://mv-sausalito-bike-flood-forecast.bandoro.dev/">Justin Bandoro's forecast</a>, which can also email you.</p>
+<p><a href="app.html">Get the iPhone app</a>, with flood forecasts and widgets</p>
 <p><a href="./">Golden Gate Bridge weather and best times to cross</a></p>
 <script>
 const box = document.querySelector(".scroll"), charts = [...box.querySelectorAll("svg")], reading = document.getElementById("reading");

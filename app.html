@@ -6,12 +6,12 @@
 <title>GGB Weather for iPhone</title>
 <meta name="description" content="Golden Gate Bridge weather, best times to ride, and Sausalito bike path flood forecasts, with widgets.">
 <link rel="canonical" href="https://www.generouscorp.com/ggb/app.html">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="app-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GGB Weather for iPhone">
 <meta property="og:description" content="Golden Gate Bridge weather, best times to ride, and Sausalito bike path flood forecasts, with widgets.">
 <meta property="og:url" content="https://www.generouscorp.com/ggb/app.html">
-<meta property="og:image" content="https://www.generouscorp.com/ggb/apple-touch-icon.png">
+<meta property="og:image" content="https://www.generouscorp.com/ggb/app-icon.png">
 <meta name="twitter:card" content="summary">
 <style>
 /* The same colors and night hours as index.html */
@@ -24,11 +24,13 @@ img { border-radius: 20px; } h1 { font-size: 1.6rem; margin: 16px 0 8px; } a { c
 </head>
 <body>
 <script>const hour = new Date().getHours(); document.body.classList.toggle("night-mode", hour < 6 || hour >= 20)</script>
-<img src="apple-touch-icon.png" width="90" height="90" alt="">
+<img src="app-icon.png" width="90" height="90" alt="">
 <h1>GGB Weather</h1>
 <p>Golden Gate Bridge weather, best times to ride, and Sausalito bike path flood forecasts, with widgets.</p>
-<!-- Install link: the TestFlight public link goes here now, and the App Store link after release -->
-<p class="quiet">The iPhone app is in testing. The install link will be here soon.</p>
+<!-- Every shared link leads here. After release, change this one address to the App Store's and update the words. -->
+<p><a class="get" id="get" href="https://testflight.apple.com/join/KmJz8T2g">Install with TestFlight</a></p>
+<p class="quiet">This is a free test version for iPhone. TestFlight is Apple's app for trying apps before release.</p>
+<script>if (/iPhone/.test(navigator.userAgent)) location.replace(document.getElementById("get").href) // Skips a tap on iPhone</script>
 <p><a href="./">See the weather on the web</a></p>
 </body>
 </html>
