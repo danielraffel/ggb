@@ -168,3 +168,19 @@ The capture time is stored in the photo's EXIF data in UTC. If the camera freeze
 The main page shows a notice when a flood is possible today or tomorrow, from `bikepath-floods.json`.
 
 `scripts/make_flood_calendar.py` builds them all, and the share image from NOAA tide predictions using the same rules as the GGB Weather app, and the "Update flood calendar" workflow runs it hourly. National Weather Service coastal flood alerts are included while they're active. The times are estimates, and rain and wind can add water.
+
+## License
+
+The code and the flood forecast files made here (`bikepath-floods.ics` and `bikepath-floods.json`) are under the [MIT License](LICENSE).
+
+These belong to others, so the MIT License doesn't cover them and their owners' terms apply:
+
+* **Bridge photos** (`ggb.screenshot.png`, `staging.ggb.screenshot.png`): [Golden Gate Bridge, Highway and Transportation District](https://goldengate.org/bridge/visiting-the-bridge/current-weather/)
+* **Bike path photos** (`bikepath.screenshot.jpg`): [Club Evexia](https://clubevexia.com/live-web-cams/)
+* **Weather data**: [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+* **Tide predictions and flood alerts**: [NOAA](https://tidesandcurrents.noaa.gov/) and the [National Weather Service](https://www.weather.gov/), U.S. Government data in the public domain
+* **6.1 ft flood level**: [Bike Path Flood Alert](https://github.com/jbandoro/mill-valley-sausalito-bikepath-flood-alert) by Justin Bandoro, MIT License
+* **Inter font** (`scripts/fonts/Inter.ttf`): [SIL Open Font License](scripts/fonts/OFL.txt)
+* **Cyclist icon** (`apple-touch-icon.png`): Apple's emoji artwork
+
+The GGB Weather name and app icon (`ggb-weather-icon.png`) aren't covered by the MIT License either.
