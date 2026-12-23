@@ -31,15 +31,17 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><strong>Effective Date:</strong> June 28, 2025</p>
+<p><strong>Effective Date:</strong> December 22, 2026</p>
 <p>At <strong>Generous Corp</strong>, we value privacy by design. GGB Weather is built to operate <strong>without collecting, storing, or tracking personal data</strong>.</p>
 <h2>1. No Data Collection</h2>
-<p>We do <strong>not</strong> collect names, email addresses, locations, IP addresses, or usage behavior. There is no analytics, crash reporting, or third-party ad tracking.</p>
+<p>We do <strong>not</strong> collect names, email addresses, locations, IP addresses, or usage behavior. There is no analytics or third-party ad tracking, and we add no crash reporting. If you use the TestFlight beta, Apple may share crash reports, basic usage and any feedback you send with us.</p>
 <h2>2. App Functionality</h2>
 <p>To function, the App fetches:</p>
 <ul>
 <li><strong>Weather data</strong> from <a href="https://open-meteo.com">Open-Meteo</a></li>
 <li><strong>Webcam image</strong> (cached on GitHub) originally provided by the <a href="https://goldengate.org/bridge/visiting-the-bridge/current-weather/">Golden Gate Bridge, Highway and Transportation District</a></li>
+<li><strong>Tide predictions</strong> from <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414819">NOAA</a> and <strong>flood alerts</strong> from the <a href="https://www.weather.gov">National Weather Service</a>, for the fixed location of the Sausalito bike path</li>
+<li><strong>Bike path photo</strong> (cached on GitHub) from the live camera at <a href="https://clubevexia.com/live-web-cams/">Club Evexia</a></li>
 <li><strong>Sunlight phase calculations</strong> using the <a href="https://github.com/BinaryBirds/Sunlight">Sunlight</a> Swift package (on-device only)</li>
 </ul>
 <p><em>"Golden Gate Bridge" is a registered trademark of the Golden Gate Bridge, Highway and Transportation District. This project is an independent effort and is not associated with the Golden Gate Bridge, Highway and Transportation District.</em></p>
@@ -47,10 +49,13 @@
 <p>The App does not request access to Location, Contacts, Files, Photos, Microphone, or Camera.</p>
 <h2>4. Local Storage</h2>
 <p>All data is cached locally on the device for performance and is not shared externally.</p>
-<h2>5. Open-Source Licenses</h2>
+<p>The flood calendar and flood emails are optional and open outside the App. The emails come from <a href="https://mv-sausalito-bike-flood-forecast.bandoro.dev/">Justin Bandoro's forecast</a>, a separate site that handles its own sign-ups.</p>
+<h2>5. Licenses and Credits</h2>
 <ul>
-<li><strong><a href="https://open-meteo.com">Open-Meteo</a></strong> Weather API by Open-Meteo.com — Open usage terms</li>
-<li><strong><a href="https://github.com/BinaryBirds/Sunlight">Sunlight</a></strong> v1.0.0 by Tibor Bödecs (BinaryBirds) — MIT License</li>
+<li><strong><a href="https://open-meteo.com">Open-Meteo</a></strong> Weather API by Open-Meteo.com — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+<li><strong><a href="https://github.com/BinaryBirds/Sunlight">Sunlight</a></strong> v1.0.0 by Tibor Bödecs (BinaryBirds) — WTFPL, version 2</li>
+<li><strong><a href="https://github.com/jbandoro/mill-valley-sausalito-bikepath-flood-alert">Bike Path Flood Alert</a></strong> by Justin Bandoro, the source of the 6.1 ft flood level — MIT License</li>
+<li><strong><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></strong> contributors, for the route of the bike path — ODbL</li>
 </ul>
 <h2>6. Changes</h2>
 <p>This policy may be updated to reflect future features. We will update the effective date above if changes are made.</p>

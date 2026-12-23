@@ -101,7 +101,7 @@ def page(rows, coming, found, alerted, now, local, half_hour):
     first = next_flood(coming, local, half_hour)
     kind, day, times, tide = (first[k] for k in ("kind", "day", "times", "tide"))
     alert = next((a for a in alerted if a[2] > now), None)
-    notice = f'<p class="alert"><strong>{escape(alert[0])}</strong> until {date(local(alert[2]))}, {clock(local(alert[2]))}. Water may run higher than predicted.</p>' if alert else ""
+    notice = f'<p class="alert"><strong>{escape(alert[0])}</strong> until {date(local(alert[2]))}, {clock(local(alert[2]))}. Water may run higher than predicted. This is a <a href="https://forecast.weather.gov/MapClick.php?lat=37.88&amp;lon=-122.517">National Weather Service alert</a> for the coast, not just the path.</p>' if alert else ""
     table = "\n".join(
         f'<tr><td><time datetime="{s:%Y-%m-%dT%H:%M%z}">{d}</time></td><td class="{k}">{k.title()} <span>{t}</span></td><td>{h}</td></tr>' for d, k, t, h, s in entries)
     about = "See when high tides may flood the Mill Valley–Sausalito bike path in Marin: next flood times, a week of tides, king tide dates and a live photo."
