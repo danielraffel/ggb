@@ -26,6 +26,7 @@ body { color-scheme: light; --bg: #f3f4f6; --card: #fff; --shadow: 0 4px 6px -1p
 body.night-mode { color-scheme: dark; --bg: #1a1a1a; --card: #2a2a2a; --shadow: 0 4px 6px -1px rgba(255,255,255,.1), 0 2px 4px -1px rgba(255,255,255,.06); --text: #f0f0f0; --quiet: #a8a8ad; --line: #4a4a4a; --link: #7ab0ff; --tide: #3cc4d1; --likely: #ffb185; --possible: #ecd06a; }
 body { font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
 h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 16px; }
+h1 { margin-bottom: 8px; } .where { margin-bottom: 16px; }
 h2 { font-size: 1.1rem; margin: 0 0 8px; }
 section { background: var(--card); box-shadow: var(--shadow); border-radius: 8px; padding: 16px; margin: 0 0 16px; }
 p { margin: 0 0 8px; } section > :last-child { margin-bottom: 0; }
@@ -56,6 +57,7 @@ input { width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; pa
 <body>
 <script>const hour = new Date().getHours(); document.body.classList.toggle("night-mode", hour < 6 || hour >= 20)</script>
 <h1>Mill Valley–Sausalito Bike Path Flooding</h1>
+<p class="quiet where">The 2.3-mile path along Richardson Bay, from Mike's Bikes in Sausalito north to E Blithedale Ave near Camino Alto in Mill Valley. <a href="https://maps.apple.com/directions?source=37.87323,-122.50657&amp;destination=37.90055,-122.52678&amp;mode=cycling">See it on a map</a></p>
 <section>
 <p class="quiet">Next possible flood</p>
 <p class="big likely">Flooding likely</p>
