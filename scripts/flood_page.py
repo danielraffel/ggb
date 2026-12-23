@@ -188,7 +188,7 @@ input {{ width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; p
 <p class="quiet">Predicted high tide of {tide}. The path can flood from about 6.1 ft.</p>
 {notice}
 </section>
-<a href="https://clubevexia.com/live-web-cams/"><img src="https://raw.githubusercontent.com/danielraffel/ggb/main/bikepath.screenshot.jpg" width="1280" height="720" alt="Latest photo of the parking lot and bike path by Club Evexia in Sausalito"></a>
+<a href="https://clubevexia.com/live-web-cams/"><img id="path-image" src="https://raw.githubusercontent.com/danielraffel/ggb/main/bikepath.screenshot.jpg" width="1280" height="720" alt="Latest photo of the parking lot and bike path by Club Evexia in Sausalito"></a>
 <section>
 <div class="top"><h2>Tides This Week</h2><span id="reading" class="quiet" aria-live="polite"></span>
 <span class="zoom" hidden><button type="button" data-show="hours" aria-pressed="true">Hours</button><button type="button" data-show="week" aria-pressed="false">Week</button></span></div>
@@ -214,6 +214,7 @@ input {{ width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; p
 <p class="quiet">These are estimates, updated every hour from <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414819">NOAA tide predictions for Sausalito</a> and National Weather Service flood alerts. Rain and wind can add water, so check conditions before you go. Floods at night aren't listed. The flood level is based on <a href="https://mv-sausalito-bike-flood-forecast.bandoro.dev/">Justin Bandoro's forecast</a>, which can also email you.</p>
 <p><a href="app.html">Get the iPhone app</a>, with flood forecasts and widgets</p>
 <p><a href="./">Golden Gate Bridge weather and best times to cross</a></p>
+<script src="photo-night.js"></script>
 <script>
 const box = document.querySelector(".scroll"), charts = [...box.querySelectorAll("svg")], reading = document.getElementById("reading");
 const shown = () => charts.find(c => !c.hasAttribute("hidden"));
