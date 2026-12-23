@@ -106,9 +106,9 @@ def page(rows, coming, found, alerted, now, local, half_hour):
         f'<tr><td><time datetime="{s:%Y-%m-%dT%H:%M%z}">{d}</time></td><td class="{k}">{k.title()} <span>{t}</span></td><td>{h}</td></tr>' for d, k, t, h, s in entries)
     about = "See when high tides may flood the Mill Valley–Sausalito bike path in Marin: next flood times, a week of tides, king tide dates and a live photo."
     share = f"Flooding {kind} {day}, {times}, with a predicted high tide of {tide}. See the week's tides and a live photo."
-    image = f"{SITE}bikepath-share.png?v={first['start']:%Y%m%d}{kind}"  # A new address, because apps remember share images
+    image = f"{SITE}bikepath-share.png?v=2-{first['start']:%Y%m%d}{kind}"  # A new address, because apps remember share images
     data = {
-        "@context": "https://schema.org", "@type": "Dataset", "name": "Mill Valley–Sausalito bike path flood forecast",
+        "@context": "https://schema.org", "@type": "Dataset", "name": "Sausalito bike path flood forecast", "alternateName": "Mill Valley–Sausalito Path flood forecast",
         "description": about, "url": SITE + "bikepath.html", "image": image, "isAccessibleForFree": True,
         "isBasedOn": "https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414819",
         "variableMeasured": ["Predicted tide height", "Likelihood of path flooding"],
@@ -125,7 +125,7 @@ def page(rows, coming, found, alerted, now, local, half_hour):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mill Valley–Sausalito Bike Path Flooding: Tides and Next Floods</title>
+<title>Sausalito Bike Path Flooding: Mill Valley–Sausalito Tides</title>
 <meta name="description" content="{about}">
 <link rel="canonical" href="{SITE}bikepath.html">
 <link rel="alternate" type="text/calendar" title="Bike path floods" href="{SITE}bikepath-floods.ics">
@@ -133,7 +133,7 @@ def page(rows, coming, found, alerted, now, local, half_hour):
 <link rel="alternate" type="application/json" title="Next bike path floods" href="{SITE}bikepath-floods.json">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Golden Gate Bridge Weather">
-<meta property="og:title" content="Mill Valley–Sausalito Bike Path Flooding">
+<meta property="og:title" content="Sausalito Bike Path Flooding">
 <meta property="og:description" content="{share}">
 <meta property="og:url" content="{SITE}bikepath.html">
 <meta property="og:image" content="{image}">
@@ -147,7 +147,7 @@ def page(rows, coming, found, alerted, now, local, half_hour):
 body {{ color-scheme: light; --bg: #f3f4f6; --card: #fff; --shadow: 0 4px 6px -1px rgba(0,0,0,.1), 0 2px 4px -1px rgba(0,0,0,.06); --text: #111; --quiet: #5f6368; --line: #d1d5db; --link: #2563eb; --tide: #0a8f9c; --likely: #9a380b; --possible: #6b5600; }}
 body.night-mode {{ color-scheme: dark; --bg: #1a1a1a; --card: #2a2a2a; --shadow: 0 4px 6px -1px rgba(255,255,255,.1), 0 2px 4px -1px rgba(255,255,255,.06); --text: #f0f0f0; --quiet: #a8a8ad; --line: #4a4a4a; --link: #7ab0ff; --tide: #3cc4d1; --likely: #ffb185; --possible: #ecd06a; }}
 body {{ font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }}
-h1 {{ font-size: 1.6rem; line-height: 1.2; margin: 0 0 16px; }}
+h1 {{ font-size: min(1.6rem, 6.4vw); line-height: 1.2; margin: 0 0 16px; }}
 h1 {{ margin-bottom: 8px; }} .where {{ margin-bottom: 16px; }}
 h2 {{ font-size: 1.1rem; margin: 0 0 8px; }}
 section {{ background: var(--card); box-shadow: var(--shadow); border-radius: 8px; padding: 16px; margin: 0 0 16px; }}
@@ -178,8 +178,8 @@ input {{ width: 100%; box-sizing: border-box; font: inherit; font-size: .9rem; p
 </head>
 <body>
 <script>const hour = new Date().getHours(); document.body.classList.toggle("night-mode", hour < 6 || hour >= 20)</script>
-<h1>Mill Valley–Sausalito Bike Path Flooding</h1>
-<p class="quiet where">The 2.3-mile path along Richardson Bay, from Mike's Bikes in Sausalito north to E Blithedale Ave near Camino Alto in Mill Valley. <a href="https://maps.apple.com/directions?source=37.87323,-122.50657&amp;destination=37.90055,-122.52678&amp;mode=cycling">See it on a map</a></p>
+<h1>Sausalito Bike Path Flooding</h1>
+<p class="quiet where">The Mill Valley–Sausalito Path runs 2.3 miles along Richardson Bay, from Mike's Bikes in Sausalito north to E Blithedale Ave near Camino Alto in Mill Valley. <a href="https://maps.apple.com/directions?source=37.87323,-122.50657&amp;destination=37.90055,-122.52678&amp;mode=cycling">See it on a map</a></p>
 <section>
 <p class="quiet">Next possible flood</p>
 <p class="big {kind}">Flooding {kind}</p>

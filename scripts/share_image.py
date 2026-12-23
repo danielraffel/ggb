@@ -22,7 +22,7 @@ def draw(path, kind, day, times, tide, start, end, peak, rows, local, clock):
     d = ImageDraw.Draw(image)
     at = lambda *v: tuple(n * SHARP for n in v)
     ink, shade = COLORS[kind]
-    d.text(at(64, 50), "Mill Valley–Sausalito Bike Path", INK, font(36, 600))
+    d.text(at(64, 50), "Sausalito Bike Path", INK, font(36, 600))
     d.text(at(64, 108), f"Flooding {kind}", ink, font(84, 700))
     d.text(at(64, 222), f"{day}, {times}", INK, font(46, 600))
     d.text(at(1136, 236), f"High tide {tide}", QUIET, font(28), anchor="ra")
