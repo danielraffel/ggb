@@ -1,9 +1,19 @@
 {
  "floods": [
   {
+   "start": "2026-12-30T12:00Z",
+   "end": "2026-12-30T15:00Z",
+   "likely": false
+  },
+  {
+   "start": "2026-12-31T12:30Z",
+   "end": "2026-12-31T16:00Z",
+   "likely": false
+  },
+  {
    "start": "2027-01-01T13:00Z",
    "end": "2027-01-01T17:00Z",
-   "likely": false
+   "likely": true
   },
   {
    "start": "2027-01-02T13:30Z",
@@ -49,16 +59,6 @@
    "start": "2027-01-18T13:00Z",
    "end": "2027-01-18T17:30Z",
    "likely": false
-  },
-  {
-   "start": "2027-01-19T13:30Z",
-   "end": "2027-01-19T19:00Z",
-   "likely": true
-  },
-  {
-   "start": "2027-01-20T14:30Z",
-   "end": "2027-01-20T20:00Z",
-   "likely": true
   }
  ]
 }
