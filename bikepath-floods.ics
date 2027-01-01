@@ -391,11 +391,12 @@ UID:20270103T1556Z@bikepath-floods.ggb
 DTSTAMP:20261222T000000Z
 DTSTART:20270103T140000Z
 DTEND:20270103T183000Z
-SUMMARY:Bike path flooding possible
+SUMMARY:Bike path flooding likely
 LOCATION:Mill Valley-Sausalito Path
 DESCRIPTION:Highest around 7:56 AM\, at a predicted 6.0 ft. The path can f
- lood from 6.1 ft.\n\nThis is an estimate from tide predictions. Rain and 
- wind can add water. Check conditions before you go.
+ lood from 6.1 ft.\n\nA Coastal Flood Advisory covers this time\, so the w
+ ater may be higher than predicted.\n\nThis is an estimate from tide predi
+ ctions. Rain and wind can add water. Check conditions before you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
